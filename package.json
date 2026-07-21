@@ -1,0 +1,37 @@
+{
+  "name": "namastereact",
+  "version": "1.0.0",
+  "description": "welcome to react journey",
+  "keywords": [],
+  "homepage": "https://github.com/dinakardj2209/learnReact#readme",
+  "bugs": {
+    "url": "https://github.com/dinakardj2209/learnReact/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dinakardj2209/learnReact.git"
+  },
+  "license": "ISC",
+  "author": "Dinakar D J",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel namaste.html",
+    "build": "parcel build namaste.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@parcel/transformer-postcss": "^2.16.4",
+    "autoprefixer": "^10.5.4",
+    "parcel": "^2.16.4",
+    "postcss": "^8.5.20",
+    "tailwindcss": "^3.4.19"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^6.30.4"
+  },
+  "browserslist": [
+    "last 2 versions"
+  ]
+}
